@@ -1,0 +1,10 @@
+# Never commit credentials or local settings
+.env
+*.pem
+.aws/
+credentials
+__pycache__/
+*.pyc
+.venv/
+.vscode/
+empty.json
